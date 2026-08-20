@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.master {
+    height: 85vh;
+    gap: 100px;
+    width: 350px;
+    margin-left: 250px;
+    
+    
+}
+.first {
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+    margin-bottom: 4px;
+}
+.second {
+    font-family: arial;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.thrid {
+    font-family: arial;
+    
+}
+.fouth {
+    width: 360px;
+    border-radius: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-color:aliceblue ;
+}
+.firth {
+    font-family: arial;
+    margin-top: 15px;
+    
+}
+
+.six 
+{
+   width: 360px;
+    border-radius: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-color:aliceblue ;
+    margin-bottom: 15px;  
+}
+
+.seven {
+    margin-left: 175px;
+    font-size:14px ;
+    text-decoration: none;
+
+}
+.checkbox {
+    margin-bottom: 21px;
+}
+
+
+.eight {
+    margin-left:3px ;
+    font-family: arial;
+    font-size: 15px;
+    vertical-align: top;
+    
+    
+}
+
+.nine {
+ background-color: rgb(23, 193, 23);
+ color: aliceblue;
+ padding-right: 180px;
+ padding-left: 150px;
+border: none;
+padding-top: 10px;
+padding-bottom: 10px;
+border-radius: 10px;
+cursor: pointer;
+font-size: 15px;
+transition: opacity 0.3s;
+}
+
+.ten {
+    margin-left: 160px;
+    margin-top: 25px;
+    font-family: arial;
+}
+.picture {
+    margin-left: 300px;
+    display: block;
+    
+
+    
+
+   
+    
+}
+
+
+   
+   
+    
+
+.eleven {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color:rgb(255, 255, 255) ;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.twelve {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 8px;
+    padding-right: 8px;
+    background-color:rgb(255, 255, 255) ;
+    border-radius: 5px;
+   margin-left: 23px;
+}
+
+.thirten {
+    font-family: arial;
+    margin-left: 50px;
+    margin-top: 25px;
+    
+}
+
+.fourten {
+    text-decoration: none;
+}
+.nine:hover {
+    opacity: 0.5;
+}
+.nine:active {
+    opacity: 0.2;
+}
+
